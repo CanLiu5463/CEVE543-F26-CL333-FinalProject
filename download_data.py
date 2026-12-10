@@ -1,4 +1,3 @@
-"""Download the hourly observations and climate archives for the coastal study."""
 import argparse
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
