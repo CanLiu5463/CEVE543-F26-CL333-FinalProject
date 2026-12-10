@@ -1,4 +1,3 @@
-"""Step 5: Estimate 21 fixed-weight mixtures using the single fits as starts."""
 import numpy as np
 
 from copula_models import SINGLE, family_bounds, fitted_parameters, mixture_density, optimize
