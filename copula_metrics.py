@@ -1,4 +1,3 @@
-"""Compute joint exceedance probabilities and copula fit scores."""
 import re
 
 import numpy as np
