@@ -1,4 +1,3 @@
-"""Prepare consistent site-wide pseudo-observations and climate covariates."""
 import argparse
 import json
 import os
