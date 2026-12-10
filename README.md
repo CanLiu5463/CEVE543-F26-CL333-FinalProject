@@ -1,4 +1,4 @@
-# event-based copula analysis between rainfall and water level
+# Event-based copula analysis between rainfall and water level
 
 Run the commands below from the project root with the project's Python
 environment. 
@@ -23,24 +23,4 @@ environment.
 | `plot_mixture_copula_heatmaps.py` | Fixed and conditional score heatmaps |
 | `plot_single_copula_fit_metrics.py` | The single-copula score figure |
 
-The fitting steps save full-precision estimates to `study_parameters_*.json`
-under each site's `rmc_bestfit/through_2025/` directory. The comparison step
-reads these files and writes the report CSVs. `model_inputs.py` prepares the
-site-wide empirical midranks and the standardized RONI and cyclone indicators.
-`copula_models.py` contains the densities and optimizer, and
-`copula_metrics.py` contains the scoring formulas. Use
-`compare_model_scores.py --p90-only` to skip P95.
 
-The latest report uses all paired events through 2025, a 1,000 km cyclone
-radius, a 3-hour buffer on each side of the rainfall event, and wide parameter
-bounds. The local-margin estimates are used only as an additional set of
-optimizer starts. The report fits and scores all use global empirical ranks.
-
-To run the same steps in order with sites fitted in parallel:
-
-```bash
-.venv/bin/python coastal_study/run_coastal_study.py all --offline
-```
-
-The older exploratory entry points are `copula.py` and `copula_seattle.py`.
-Use the step files above for the report analysis.
