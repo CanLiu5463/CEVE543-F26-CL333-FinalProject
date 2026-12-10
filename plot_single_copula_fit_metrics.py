@@ -1,4 +1,3 @@
-"""Plot full-sample diagnostics for the seven single copula families."""
 import argparse
 from pathlib import Path
 
