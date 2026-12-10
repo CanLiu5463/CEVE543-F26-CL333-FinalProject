@@ -1,4 +1,3 @@
-"""Plot annual counts and mean rainfall totals for complete 12-hour-gap events."""
 from pathlib import Path
 
 import matplotlib.pyplot as plt
