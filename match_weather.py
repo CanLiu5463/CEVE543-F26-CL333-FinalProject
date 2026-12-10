@@ -1,4 +1,3 @@
-"""Match monthly RONI and nearby cyclone tracks to each event."""
 import re
 from zipfile import ZipFile
 
