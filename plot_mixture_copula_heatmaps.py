@@ -1,4 +1,3 @@
-"""Show all two-family mixture scores using site-specific ranks for color."""
 from itertools import combinations
 from pathlib import Path
 
