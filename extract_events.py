@@ -5,7 +5,7 @@ import pandas as pd
 from match_weather import events_with_weather
 from download_data import BASIN_FILES, DATA, STUDY_SITES, site_directory, site_metadata
 
-DEFAULT_END_YEAR = 2024
+DEFAULT_END_YEAR = 2025
 
 def hourly_observations(directory, prefix, kind, date_column, value_column):
     files = sorted(directory.glob(f"{prefix}_{kind}_*.csv"))
