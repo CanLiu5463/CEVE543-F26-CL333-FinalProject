@@ -1,4 +1,3 @@
-"""Plot annual rain-event statistics under five dry-gap definitions."""
 from pathlib import Path
 
 import matplotlib.pyplot as plt
