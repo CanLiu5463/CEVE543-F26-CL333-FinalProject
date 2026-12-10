@@ -1,9 +1,7 @@
 # event-based copula analysis between rainfall and water level
 
 Run the commands below from the project root with the project's Python
-environment. The figure scripts use Times New Roman. Data tables are saved
-under `data/`, and figures are saved under `figures/`. In an editor, select
-`.venv/bin/python` as the interpreter to use the same package versions.
+environment. 
 
 ```bash
 .venv/bin/python -m pip install -r coastal_study/requirements.txt
