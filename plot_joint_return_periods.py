@@ -1,4 +1,3 @@
-"""Compare 80-year AND return contours using full-sample copula fits."""
 import argparse
 from pathlib import Path
 
