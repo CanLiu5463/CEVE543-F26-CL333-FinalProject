@@ -1,4 +1,3 @@
-"""Run the same standalone study scripts in order."""
 import argparse
 from concurrent.futures import ThreadPoolExecutor
 import os
