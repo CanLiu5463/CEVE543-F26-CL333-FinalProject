@@ -1,4 +1,3 @@
-"""Step 4: Estimate the seven single-family copulas at each site."""
 from copula_models import SINGLE, family_bounds, fitted_parameters, optimize, single_density
 from model_inputs import FIT_STEM, event_directory, load_reference_starts, load_site_events, prepare_inputs, run_sites, save_fits
 
