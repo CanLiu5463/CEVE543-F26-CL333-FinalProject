@@ -1,4 +1,4 @@
-# Reproduce the four-site coastal copula analysis
+# event-based copula analysis between rainfall and water level
 
 Run the commands below from the project root with the project's Python
 environment. The figure scripts use Times New Roman. Data tables are saved
@@ -10,22 +10,6 @@ under `data/`, and figures are saved under `figures/`. In an editor, select
 ```
 
 ## Run one step at a time
-
-```bash
-.venv/bin/python coastal_study/download_data.py --cached-only
-.venv/bin/python coastal_study/extract_events.py
-.venv/bin/python coastal_study/plot_rain_event_dry_gap_sensitivity.py
-.venv/bin/python coastal_study/plot_annual_rain_event_statistics.py
-.venv/bin/python coastal_study/fit_single_copulas.py
-.venv/bin/python coastal_study/fit_fixed_mixtures.py
-.venv/bin/python coastal_study/fit_conditional_mixtures.py
-.venv/bin/python coastal_study/compare_model_scores.py
-.venv/bin/python coastal_study/plot_mixture_copula_heatmaps.py
-.venv/bin/python coastal_study/plot_single_copula_fit_metrics.py --global-margins --horizontal-lines
-```
-
-Remove `--cached-only` to download source files. Keep the cached study files
-for exact reproduction because providers may revise the historical records.
 
 | File | What it calculates |
 |---|---|
