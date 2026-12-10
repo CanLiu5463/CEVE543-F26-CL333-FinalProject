@@ -1,4 +1,3 @@
-"""Step 6: Estimate 21 mixtures with RONI- and cyclone-dependent weights."""
 from copula_models import fitted_parameters
 from fit_fixed_mixtures import fit_mixture
 from model_inputs import COMPONENT_PAIRS, load_fits, load_reference_starts, load_site_events, prepare_inputs, run_sites, save_fits
