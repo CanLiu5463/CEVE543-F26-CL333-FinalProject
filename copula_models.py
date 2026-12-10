@@ -1,4 +1,3 @@
-"""Copula specifications, log densities, and bounded optimization."""
 import numpy as np
 from scipy.optimize import minimize
 from scipy.stats import norm
