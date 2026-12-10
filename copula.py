@@ -1,4 +1,3 @@
-"""Compare single, fixed mixture, and weather-dependent copulas by city."""
 import argparse
 from itertools import combinations
 
